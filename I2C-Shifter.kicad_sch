@@ -5,7 +5,9 @@
 	(uuid "7998995b-b784-4898-abd9-a6edd52c0400")
 	(paper "A4")
 	(title_block
-		(rev "v0.6")
+		(title "OpenMower SABO Carrierboard for Series I & II")
+		(date "2026-09-30")
+		(rev "v0.6.1")
 	)
 	(lib_symbols
 		(symbol "Device:R"

@@ -79,11 +79,11 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|191550000|90100000|99521534-0835-43ac-bf15-7ee6ddca8bd9|5db016c1-d466-4f96-b825-5e43aee72c51",
+          "clearance|191150000|94325000|a9c885a6-e0bb-448c-829c-917445f0e4b7|b66306ae-3f6e-4af8-a26b-ae59085fe4e3",
           ""
         ],
         [
-          "clearance|191550000|94325000|b66306ae-3f6e-4af8-a26b-ae59085fe4e3|a9c885a6-e0bb-448c-829c-917445f0e4b7",
+          "clearance|191550000|90100000|99521534-0835-43ac-bf15-7ee6ddca8bd9|5db016c1-d466-4f96-b825-5e43aee72c51",
           ""
         ],
         [
@@ -616,7 +616,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v0.6"
+      "sch_revision": "v0.6.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
