@@ -79,18 +79,6 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|191150000|94325000|a9c885a6-e0bb-448c-829c-917445f0e4b7|b66306ae-3f6e-4af8-a26b-ae59085fe4e3",
-          ""
-        ],
-        [
-          "clearance|191550000|90100000|99521534-0835-43ac-bf15-7ee6ddca8bd9|5db016c1-d466-4f96-b825-5e43aee72c51",
-          ""
-        ],
-        [
-          "clearance|192450000|94325000|561467d8-22ae-4ec6-996f-0ab6a68952a2|c94105dc-978e-4d02-90fc-a1b785d223cf",
-          ""
-        ],
-        [
           "courtyards_overlap|107225000|87973020|8e1500d9-96ef-4a02-b341-fb6cf45a35ef|c580dbcc-227b-473d-b289-0a7556b11e39",
           ""
         ],
