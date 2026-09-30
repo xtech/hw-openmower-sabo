@@ -642,17 +642,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25900"
-			(at 132.08 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 132.08 86.36 90)
 			(hide yes)
@@ -665,6 +654,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 132.08 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25900"
 			(at 132.08 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -762,17 +762,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C75547"
-			(at 125.73 90.17 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MFPN" "BSS138P,215"
 			(at 125.73 90.17 90)
 			(hide yes)
@@ -796,6 +785,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 125.73 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C75547"
 			(at 125.73 90.17 90)
 			(hide yes)
 			(show_name no)

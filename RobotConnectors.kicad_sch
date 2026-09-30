@@ -14538,17 +14538,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2676799"
-			(at 168.91 290.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 168.91 267.97 0)
 			(hide yes)
@@ -14561,6 +14550,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 168.91 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2676799"
 			(at 168.91 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -15432,17 +15432,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C17634"
-			(at 207.01 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Stock" "335994"
 			(at 207.01 162.56 0)
 			(hide yes)
@@ -15641,6 +15630,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17634"
+			(at 207.01 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "45cba930-2ba4-4f7a-9a5e-fa17da29a964")
 		)
@@ -15825,17 +15825,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7429580"
-			(at 151.13 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 151.13 129.54 0)
 			(hide yes)
@@ -15848,6 +15837,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 151.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7429580"
 			(at 151.13 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -17182,17 +17182,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2676799"
-			(at 168.91 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 168.91 213.36 0)
 			(hide yes)
@@ -17205,6 +17194,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 168.91 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2676799"
 			(at 168.91 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -17523,7 +17523,7 @@
 		(dnp no)
 		(uuid "4b333313-b54b-4c58-a660-2c1e4aa52e25")
 		(property "Reference" "R104"
-			(at 185.42 193.294 90)
+			(at 185.674 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24998,7 +24998,7 @@
 		(dnp no)
 		(uuid "bbfed54a-9fa7-47f4-91fc-94fe4499e8c4")
 		(property "Reference" "R105"
-			(at 187.96 193.294 90)
+			(at 188.214 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25007,7 +25007,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 189.23 198.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25017,7 +25017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.452 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -25039,7 +25039,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 189.23 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -25061,7 +25061,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25744"
+		(property "LCSC Part #" "C4190"
 			(at 189.23 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -25164,17 +25164,6 @@
 			)
 		)
 		(property "Description" "125mW Thick Film Resistors 150V ±1% ±200ppm/°C 33Ω 0805 Chip Resistor - Surface Mount ROHS"
-			(at 204.47 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17634"
 			(at 204.47 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -25373,6 +25362,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 204.47 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17634"
 			(at 204.47 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -25708,17 +25708,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C184429"
-			(at 363.22 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 363.22 190.5 0)
 			(hide yes)
@@ -25731,6 +25720,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 363.22 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C184429"
 			(at 363.22 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -26747,17 +26747,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3008551"
-			(at 149.86 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 149.86 153.67 0)
 			(hide yes)
@@ -26770,6 +26759,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 149.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3008551"
 			(at 149.86 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -27543,17 +27543,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2676799"
-			(at 72.39 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Capacitance" ""
 			(at 72.39 237.49 0)
 			(hide yes)
@@ -27566,6 +27555,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 72.39 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2676799"
 			(at 72.39 237.49 0)
 			(hide yes)
 			(show_name no)
