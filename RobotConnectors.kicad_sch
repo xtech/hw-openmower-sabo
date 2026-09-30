@@ -23113,7 +23113,7 @@
 				)
 			)
 		)
-		(property "Value" "33k 0.1%"
+		(property "Value" "47k 0.1%"
 			(at 65.024 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23167,29 +23167,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C705768"
-			(at 62.23 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" ""
-			(at 62.23 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" ""
+		(property "LCSC Part #" "C335087"
 			(at 62.23 69.85 90)
 			(hide yes)
 			(show_name no)

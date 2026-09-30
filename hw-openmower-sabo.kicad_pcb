@@ -60707,7 +60707,7 @@
 				)
 			)
 		)
-		(property "Value" "33k 0.1%"
+		(property "Value" "47k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "8cbd39c6-90d2-448f-b0f1-6ca9827a484a")
@@ -60755,38 +60755,12 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C705768"
+		(property "LCSC Part #" "C335087"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f4670f63-4d7f-40df-a4f8-56a7dfc2f238")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Capacitance" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ea7dca75-7af8-4200-b910-dd00be1a343d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Voltage Rated" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d86563f3-5366-4fdb-b66d-23ff2213b251")
 			(effects
 				(font
 					(size 1 1)
