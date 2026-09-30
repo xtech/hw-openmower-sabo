@@ -123981,16 +123981,15 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+	(footprint "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "B.Cu")
 		(uuid "b561a29d-a10b-4e33-b50f-1979d6515a93")
 		(at 21.8 54.25 90)
-		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
-		(tags "net tie solder jumper bridged")
+		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, open")
+		(tags "solder jumper open")
 		(property "Reference" "JP6"
-			(at 0 1.8 90)
+			(at 0 1.8 270)
 			(layer "B.SilkS")
-			(hide yes)
 			(uuid "7a6de972-7af3-458b-8125-8486f07e7a8d")
 			(effects
 				(font
@@ -124000,8 +123999,8 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "VTref"
-			(at 0 -1.9 90)
+		(property "Value" "Jumper_2_Open"
+			(at 0 -1.9 270)
 			(layer "B.Fab")
 			(uuid "9f5fe4eb-f905-419e-ac62-45967c6acd79")
 			(effects
@@ -124026,7 +124025,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Jumper, 2-pole, closed/bridged"
+		(property "Description" "Jumper, 2-pole, open"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -124035,34 +124034,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Capacitance" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "77280d14-4f06-4b5c-aef4-162f321dd394")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Voltage Rated" ""
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "71711479-fbe1-47ea-b5f0-2385a060a6b9")
-			(effects
-				(font
-					(size 1 1)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -124080,20 +124051,7 @@
 		)
 		(zone_connect 1)
 		(attr allow_soldermask_bridges)
-		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_poly
-			(pts
-				(xy 0.25 0.3) (xy -0.25 0.3) (xy -0.25 -0.3) (xy 0.25 -0.3)
-			)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-			(fill yes)
-			(layer "B.Cu")
-			(uuid "ca523f3f-89f9-48ca-8584-8e847ec8b1f7")
-		)
 		(fp_rect
 			(start -0.15 0.75)
 			(end 0.15 -0.75)
