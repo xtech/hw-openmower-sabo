@@ -4419,6 +4419,247 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "nlbn:RS0102YH8_C783414"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RS0102YH8"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "nlbn:RS0102YH8_C783414"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Level-Translators-Shifters_Jiangsu-RUNIC-Tech-RS0102YH8_C783414.html"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RS0102YH8 SOT-23-8_L3.0-W1.7-P0.65-LS2.8-BL"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C783414"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RS0102YH8_C783414_0_1"
+				(rectangle
+					(start -8.89 6.35)
+					(end 8.89 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type color)
+						(color 255 192 203 1)
+					)
+				)
+				(circle
+					(center -7.62 5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -11.43 3.81 0)
+					(length 2.54)
+					(name "VCCB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 1.27 0)
+					(length 2.54)
+					(name "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -1.27 0)
+					(length 2.54)
+					(name "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -3.81 0)
+					(length 2.54)
+					(name "OE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -3.81 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -1.27 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 1.27 180)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 3.81 180)
+					(length 2.54)
+					(name "VCCA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "nlbn:SN74LVC07ADBR_C2676799"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5601,6 +5842,12 @@
 		(uuid "18e257dc-f5aa-4a89-be80-5fe7315de443")
 	)
 	(junction
+		(at 109.22 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "195b8ca8-6d89-4636-a25a-09af3c2e57ed")
+	)
+	(junction
 		(at 157.48 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5755,6 +6002,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a81f6cf-b360-43d8-8cd0-278e195917a8")
+	)
+	(junction
+		(at 63.5 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5dd98084-1cf6-4610-8bdd-3ad02968d576")
 	)
 	(junction
 		(at 179.07 193.04)
@@ -5979,7 +6232,13 @@
 		(uuid "b3ac9aff-f749-4b03-ad4d-407cd2e534af")
 	)
 	(junction
-		(at 135.89 100.33)
+		(at 86.36 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b78cd1c9-4136-4894-9ccf-8b8e394df0be")
+	)
+	(junction
+		(at 135.89 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9d32599-f179-4335-b168-58ce8751d87e")
@@ -6252,16 +6511,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 55.88) (xy 110.49 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04ec35b8-762a-4577-a5be-1c49c7f32d6b")
-	)
-	(wire
-		(pts
 			(xy 81.28 232.41) (xy 124.46 232.41)
 		)
 		(stroke
@@ -6332,7 +6581,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 45.72) (xy 101.6 45.72)
+			(xy 86.36 49.53) (xy 116.84 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6602,16 +6851,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 43.18) (xy 105.41 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "176caa16-8a35-4ed2-b1c2-3303a249a83b")
-	)
-	(wire
-		(pts
 			(xy 349.25 173.99) (xy 349.25 176.53)
 		)
 		(stroke
@@ -6852,6 +7091,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 54.61) (xy 96.52 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ec52991-1c7c-4202-8370-abfdb339cb66")
+	)
+	(wire
+		(pts
 			(xy 140.97 147.32) (xy 144.78 147.32)
 		)
 		(stroke
@@ -6922,6 +7171,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 36.83) (xy 63.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "240b2c94-4d01-45a3-bcaa-70ffcb6589d7")
+	)
+	(wire
+		(pts
 			(xy 152.4 80.01) (xy 157.48 80.01)
 		)
 		(stroke
@@ -6959,6 +7218,16 @@
 			(type default)
 		)
 		(uuid "294836c2-bb1d-43bb-8129-8249d7d56bc0")
+	)
+	(wire
+		(pts
+			(xy 110.49 33.02) (xy 110.49 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a5040a8-346c-4a33-8635-9e3521ada933")
 	)
 	(wire
 		(pts
@@ -7132,6 +7401,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 45.72) (xy 107.95 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3004f5bf-efcd-445a-8fbe-6610eb09dfb5")
+	)
+	(wire
+		(pts
 			(xy 153.67 201.93) (xy 153.67 218.44)
 		)
 		(stroke
@@ -7149,16 +7428,6 @@
 			(type default)
 		)
 		(uuid "30cbdf03-184f-4b9b-bbaa-a5886a8d48f5")
-	)
-	(wire
-		(pts
-			(xy 110.49 52.07) (xy 116.84 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "315062ea-2b08-4d49-971d-ec391b75025b")
 	)
 	(wire
 		(pts
@@ -7252,6 +7521,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 52.07) (xy 63.5 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "382c7dbf-436e-4667-b3db-605f81874c39")
+	)
+	(wire
+		(pts
 			(xy 300.99 0) (xy 309.88 0)
 		)
 		(stroke
@@ -7332,6 +7611,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 36.83) (xy 86.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d98214b-c95f-4951-9595-01293af9e38b")
+	)
+	(wire
+		(pts
 			(xy 223.52 22.86) (xy 223.52 29.21)
 		)
 		(stroke
@@ -7342,7 +7631,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 100.33) (xy 135.89 101.6)
+			(xy 135.89 99.06) (xy 135.89 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7399,16 +7688,6 @@
 			(type default)
 		)
 		(uuid "40aee469-5f36-44e4-a8e9-51d16faef86b")
-	)
-	(wire
-		(pts
-			(xy 69.85 55.88) (xy 83.82 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4100e843-b776-4033-8a8c-e7a241eb9a72")
 	)
 	(wire
 		(pts
@@ -7552,16 +7831,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 43.18) (xy 78.74 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a0fe000-99ca-4699-8b89-2c3289e05985")
-	)
-	(wire
-		(pts
 			(xy 52.07 226.06) (xy 52.07 232.41)
 		)
 		(stroke
@@ -7652,6 +7921,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 49.53) (xy 63.5 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e59bc6f-394b-4cfa-bed1-b4cd5259a4a4")
+	)
+	(wire
+		(pts
 			(xy 214.63 81.28) (xy 238.76 81.28)
 		)
 		(stroke
@@ -7679,16 +7958,6 @@
 			(type default)
 		)
 		(uuid "4fa82c80-ba54-484d-b399-5b8c77a05fde")
-	)
-	(wire
-		(pts
-			(xy 101.6 53.34) (xy 105.41 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fd4fab7-3c17-4fb9-a7ea-4c3571ccad89")
 	)
 	(wire
 		(pts
@@ -7832,13 +8101,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 55.88) (xy 110.49 55.88)
+			(xy 86.36 52.07) (xy 116.84 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "59db1b72-87b1-45c8-b9f3-d1a9bf362935")
+	)
+	(wire
+		(pts
+			(xy 107.95 38.1) (xy 107.95 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a133fcb-63a9-469f-98e4-974138cbf51c")
 	)
 	(wire
 		(pts
@@ -7962,7 +8241,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 100.33) (xy 134.62 100.33)
+			(xy 135.89 99.06) (xy 134.62 99.06)
 		)
 		(stroke
 			(width 0)
@@ -8202,6 +8481,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 43.18) (xy 93.98 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724e5281-e6f0-4525-9dde-64beb5521e11")
+	)
+	(wire
+		(pts
 			(xy 96.52 76.2) (xy 96.52 78.74)
 		)
 		(stroke
@@ -8219,6 +8508,16 @@
 			(type default)
 		)
 		(uuid "7265bbff-3c23-4e0f-95fa-6b20db7d6c8a")
+	)
+	(wire
+		(pts
+			(xy 86.36 43.18) (xy 86.36 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d8c2a2-039d-4d0d-abad-d5e0989b7b8a")
 	)
 	(wire
 		(pts
@@ -8299,16 +8598,6 @@
 			(type default)
 		)
 		(uuid "78c5eb24-f333-4d8f-a911-372414150fab")
-	)
-	(wire
-		(pts
-			(xy 83.82 53.34) (xy 78.74 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ad3a69f-9173-449d-a416-bbf722097051")
 	)
 	(wire
 		(pts
@@ -8402,7 +8691,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 30.48) (xy 134.62 39.37)
+			(xy 134.62 31.75) (xy 134.62 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8489,6 +8778,16 @@
 			(type default)
 		)
 		(uuid "8296defd-4f6d-4b52-977c-2d098f475549")
+	)
+	(wire
+		(pts
+			(xy 86.36 54.61) (xy 87.63 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "829de964-3f63-496e-b558-3daca9c507b6")
 	)
 	(wire
 		(pts
@@ -8609,16 +8908,6 @@
 			(type default)
 		)
 		(uuid "8c3bf434-dec3-4ae9-bb4c-e1d469cc1b92")
-	)
-	(wire
-		(pts
-			(xy 69.85 45.72) (xy 83.82 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d8a9474-43bc-449f-a858-c47a6eab500f")
 	)
 	(wire
 		(pts
@@ -9172,6 +9461,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 45.72) (xy 110.49 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c8bb0b-58d9-4d87-9284-5cba1e5ec6db")
+	)
+	(wire
+		(pts
 			(xy 231.14 25.4) (xy 238.76 25.4)
 		)
 		(stroke
@@ -9229,16 +9528,6 @@
 			(type default)
 		)
 		(uuid "ae1664f7-342a-4620-8c23-5b6d81655b36")
-	)
-	(wire
-		(pts
-			(xy 110.49 49.53) (xy 110.49 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae57a057-994e-4312-a357-2944072e34e3")
 	)
 	(wire
 		(pts
@@ -9529,6 +9818,16 @@
 			(type default)
 		)
 		(uuid "bd943bf0-b4e4-43d2-b2ad-b7fa87be77ba")
+	)
+	(wire
+		(pts
+			(xy 109.22 33.02) (xy 110.49 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be04acef-ae1e-4e0b-8923-862f471d7e57")
 	)
 	(wire
 		(pts
@@ -9852,6 +10151,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 33.02) (xy 109.22 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfdf00b6-db53-4650-a68c-44992ca0662e")
+	)
+	(wire
+		(pts
 			(xy 165.1 31.75) (xy 165.1 34.29)
 		)
 		(stroke
@@ -9952,6 +10261,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 43.18) (xy 63.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a79c11-7678-4006-a1e7-ed848d070c61")
+	)
+	(wire
+		(pts
 			(xy 209.55 0) (xy 219.71 0)
 		)
 		(stroke
@@ -10032,6 +10351,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 54.61) (xy 63.5 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d870f0e5-075e-4dd3-bda3-41feb0c7fb18")
+	)
+	(wire
+		(pts
 			(xy 187.96 175.26) (xy 190.5 175.26)
 		)
 		(stroke
@@ -10062,7 +10391,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 100.33) (xy 135.89 100.33)
+			(xy 137.16 99.06) (xy 135.89 99.06)
 		)
 		(stroke
 			(width 0)
@@ -10079,16 +10408,6 @@
 			(type default)
 		)
 		(uuid "da99c9f9-fb05-4966-8e51-77da56595720")
-	)
-	(wire
-		(pts
-			(xy 110.49 49.53) (xy 116.84 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dad7aada-7b3b-49f6-a54e-c08c540d5262")
 	)
 	(wire
 		(pts
@@ -10172,7 +10491,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 97.79) (xy 137.16 100.33)
+			(xy 137.16 97.79) (xy 137.16 99.06)
 		)
 		(stroke
 			(width 0)
@@ -10202,7 +10521,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 100.33) (xy 134.62 97.79)
+			(xy 134.62 99.06) (xy 134.62 97.79)
 		)
 		(stroke
 			(width 0)
@@ -10522,6 +10841,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 30.48) (xy 109.22 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1fe2944-bd14-461f-8b33-03959fbe7251")
+	)
+	(wire
+		(pts
 			(xy 350.52 27.94) (xy 377.19 27.94)
 		)
 		(stroke
@@ -10770,6 +11099,16 @@
 		)
 		(uuid "09d45f03-117a-4877-9985-276adcdee63b")
 	)
+	(label "5V"
+		(at 86.36 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b014b3d-437b-4055-8cc2-e91ae280f3e6")
+	)
 	(label "LCD_MOSI_3V"
 		(at 300.99 162.56 180)
 		(effects
@@ -10799,6 +11138,16 @@
 			(justify left bottom)
 		)
 		(uuid "115c0cd9-53d5-4f4f-9a76-2e7a5267bd33")
+	)
+	(label "5V"
+		(at 134.62 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1477a762-0697-44f1-8806-43bae2ba7fc8")
 	)
 	(label "3.3V"
 		(at 327.66 228.6 180)
@@ -10860,15 +11209,25 @@
 		)
 		(uuid "1fafd143-7209-4bae-b363-4999453f000d")
 	)
-	(label "3.3V"
-		(at 78.74 43.18 0)
+	(label "5V"
+		(at 165.1 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "20a8086b-478c-402c-89cb-9b645100764e")
+		(uuid "23cf022e-9f20-4f97-a515-38755fe0b0ef")
+	)
+	(label "3.3V"
+		(at 96.52 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27a0f232-3dce-44a8-a9ec-ff317fa98c21")
 	)
 	(label "UI_S1_BTN_DOWN"
 		(at 214.63 81.28 0)
@@ -10911,16 +11270,6 @@
 		(uuid "2a090331-4b04-46a6-9663-5718558dc2e8")
 	)
 	(label "5V"
-		(at 134.62 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2c5af344-c72f-442d-9d16-53ce969fd25b")
-	)
-	(label "5V"
 		(at 40.64 212.09 0)
 		(effects
 			(font
@@ -10959,6 +11308,16 @@
 			(justify left bottom)
 		)
 		(uuid "36f2a487-9b1b-4e13-9196-3a6819acaba7")
+	)
+	(label "5V"
+		(at 109.22 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3724f8d7-33e8-47c9-8c36-d179c9ccff27")
 	)
 	(label "HALL2_5V"
 		(at 295.91 54.61 180)
@@ -11220,6 +11579,16 @@
 		)
 		(uuid "6659c5fe-9927-4f24-95ba-da451a0cb847")
 	)
+	(label "I2C_GPIO_SDA_5V"
+		(at 88.9 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66ce3c4d-8ee2-4a40-a38e-5a0b1ec11aab")
+	)
 	(label "UI_S1_LED_HOME"
 		(at 191.77 80.01 180)
 		(effects
@@ -11310,6 +11679,16 @@
 		)
 		(uuid "717ea933-d7c4-4324-82dd-7b8848e70dff")
 	)
+	(label "5V"
+		(at 161.29 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74cb7c3f-b0ae-458b-b085-86d3401d6e3e")
+	)
 	(label "BMS_I2C_SDA"
 		(at 300.99 148.59 180)
 		(effects
@@ -11390,16 +11769,6 @@
 		)
 		(uuid "80fff6af-b901-440f-82ee-5549c9a61b87")
 	)
-	(label "5V"
-		(at 161.29 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8384781f-6091-48bd-b72f-08cd86662326")
-	)
 	(label "USS_1_ECHO_5V"
 		(at 128.27 215.9 0)
 		(effects
@@ -11429,16 +11798,6 @@
 			(justify left bottom)
 		)
 		(uuid "86f46444-b582-4f83-af79-ea5f04c94c3e")
-	)
-	(label "5V"
-		(at 105.41 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8b12ca84-6321-44c6-84fa-7586a37a0589")
 	)
 	(label "USS_2_ECHO_5V"
 		(at 205.74 262.89 180)
@@ -11479,6 +11838,16 @@
 			(justify left bottom)
 		)
 		(uuid "9678c02d-51ab-41e7-9f79-ed31f1e7cbcd")
+	)
+	(label "I2C_GPIO_SCL_5V"
+		(at 88.9 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "970917ae-4251-4a12-8ab0-c31addc4ce79")
 	)
 	(label "USS_4_TRIGGER_5V"
 		(at 354.33 64.77 0)
@@ -11580,16 +11949,6 @@
 		)
 		(uuid "b0d92238-ce2c-4300-bc6f-c47b1c518fa4")
 	)
-	(label "5V"
-		(at 165.1 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1a59620-2204-47bb-be25-71804de12bca")
-	)
 	(label "HALL3_5V"
 		(at 295.91 57.15 180)
 		(effects
@@ -11599,16 +11958,6 @@
 			(justify right bottom)
 		)
 		(uuid "b9a413a3-b225-46ac-a194-54fce85e818c")
-	)
-	(label "3.3V"
-		(at 78.74 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "baeb1dd9-62ea-4df5-a6db-a2bacf374359")
 	)
 	(label "3.3V"
 		(at 179.07 237.49 0)
@@ -11671,7 +12020,7 @@
 		(uuid "c87224df-17ec-401a-a936-cb5e3196c41d")
 	)
 	(label "I2C_GPIO.SCL"
-		(at 69.85 55.88 0)
+		(at 48.26 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11801,18 +12150,8 @@
 		)
 		(uuid "db2d6774-d49f-415c-99cd-37d823f557fa")
 	)
-	(label "5V"
-		(at 105.41 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "de938ae3-e6cc-451f-887e-d45ab1c4eeea")
-	)
 	(label "I2C_GPIO.SDA"
-		(at 69.85 45.72 0)
+		(at 48.26 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11840,6 +12179,16 @@
 			(justify left bottom)
 		)
 		(uuid "e50310f1-939c-4147-99a3-6bc926ee2841")
+	)
+	(label "3.3V"
+		(at 63.5 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6992eb0-b935-4a18-99f9-0a4e2a6da2de")
 	)
 	(label "LCD_MOSI_3V"
 		(at 300.99 80.01 180)
@@ -13041,6 +13390,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 55.88 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07f37cab-b998-4ecd-aaaa-beaf314137d7")
+		(property "Reference" "#PWR0145"
+			(at 55.88 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 51.308 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef4493c6-d6e8-4bc5-9a10-7f11704d573a")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "#PWR0145")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 280.67 -2.54 0)
 		(unit 1)
@@ -13691,6 +14118,209 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 107.95 41.91 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ac9a683-5cd5-454a-a638-ae84894174de")
+		(property "Reference" "R107"
+			(at 106.68 36.576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3k3"
+			(at 107.95 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 109.728 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 107.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative" ""
+			(at 107.95 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22978"
+			(at 107.95 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" ""
+			(at 107.95 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" ""
+			(at 107.95 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "92325a19-c276-48e0-b3c7-b2ce85086cda")
+		)
+		(pin "1"
+			(uuid "67763183-83ee-47fa-b23e-9d1bdfbc1c37")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ce81128-9387-4301-91b0-7ee16cb8031e")
+		(property "Reference" "#PWR0182"
+			(at 55.88 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.42 54.6099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 62.23 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14148413-ba35-4ac5-a275-fb5759e785e3")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "#PWR0182")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "nlbn:SN74LVC07ADBR_C2676799")
 		(at 168.91 267.97 0)
 		(unit 1)
@@ -13834,6 +14464,130 @@
 			(project "hw-openmower-sabo"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
 					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 54.61 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "218c0c62-e83a-4ce0-9ff9-239f70f66331")
+		(property "Reference" "R106"
+			(at 91.44 56.896 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 91.44 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 91.44 52.832 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 91.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative" ""
+			(at 91.44 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25804"
+			(at 91.44 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" ""
+			(at 91.44 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" ""
+			(at 91.44 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7e8d5e4-19f6-4bfd-a876-f963d10d7f58")
+		)
+		(pin "1"
+			(uuid "fa07b95e-a13c-4a60-b749-d667e171ec8f")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -15524,6 +16278,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 90.17 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39995773-5bd7-47b3-9aba-cce0480f783d")
+		(property "Reference" "C97"
+			(at 91.948 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 87.63 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 86.36 44.1452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+			(at 90.17 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative" ""
+			(at 90.17 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C307331"
+			(at 90.17 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" ""
+			(at 90.17 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" ""
+			(at 90.17 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "157261f5-30fb-47b3-a6bb-8cd1cc56bfbc")
+		)
+		(pin "2"
+			(uuid "b1c65b26-c200-4309-853a-19ed9076b007")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "C97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 140.97 147.32 0)
 		(mirror y)
@@ -16329,6 +17208,84 @@
 			(project "hw-openmower-sabo"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
 					(reference "C86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 93.98 44.45 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4783747c-8f9c-4317-bdc8-9c7182f78189")
+		(property "Reference" "#PWR0115"
+			(at 93.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 98.044 46.482 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 93.98 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1defbb4-a51c-4219-8204-9a4acb5a9ea4")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -17626,6 +18583,115 @@
 		)
 	)
 	(symbol
+		(lib_id "nlbn:RS0102YH8_C783414")
+		(at 74.93 50.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e250491-db05-4421-9547-00d31af62d12")
+		(property "Reference" "U17"
+			(at 74.93 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RS0102YH8"
+			(at 74.93 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "nlbn:RS0102YH8_C783414"
+			(at 74.93 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Level-Translators-Shifters_Jiangsu-RUNIC-Tech-RS0102YH8_C783414.html"
+			(at 74.93 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RS0102YH8 SOT-23-8_L3.0-W1.7-P0.65-LS2.8-BL"
+			(at 74.93 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C783414"
+			(at 74.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "591e79ad-54f1-4afb-aec6-5d740261d199")
+		)
+		(pin "8"
+			(uuid "efa921b3-5357-4763-9f79-d544ca1c179d")
+		)
+		(pin "6"
+			(uuid "357bfc4f-baaf-4c2b-a629-771bc5188d96")
+		)
+		(pin "1"
+			(uuid "916f69b2-5ed1-4cdd-8da4-394c56c6dfce")
+		)
+		(pin "7"
+			(uuid "54396e04-6609-4718-92d6-eae25150a321")
+		)
+		(pin "5"
+			(uuid "876f2f06-ac2a-422d-89f0-6084e075b6ea")
+		)
+		(pin "2"
+			(uuid "78b0b58c-2535-49c4-9fef-c432bff75ada")
+		)
+		(pin "3"
+			(uuid "bb6b98a3-17c3-42c2-9328-2924fa373f05")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "C_1")
 		(lib_id "Device:C")
 		(at 96.52 82.55 0)
@@ -18221,6 +19287,131 @@
 			(project "hw-openmower-sabo"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
 					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 59.69 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "641d29f9-96e7-41a7-ab61-8f6826930fa9")
+		(property "Reference" "C98"
+			(at 54.356 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 56.388 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 55.88 44.1452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+			(at 59.69 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative" ""
+			(at 59.69 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C307331"
+			(at 59.69 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" ""
+			(at 59.69 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" ""
+			(at 59.69 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24af2944-35f2-45dc-adce-3a418afd7b9c")
+		)
+		(pin "2"
+			(uuid "1e27bb4b-7963-4c7a-b60b-373eed5d538f")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "C98")
 					(unit 1)
 				)
 			)
@@ -21976,6 +23167,130 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 110.49 41.91 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a029dbe5-fa5e-4ed2-8480-4356dce31bd7")
+		(property "Reference" "R113"
+			(at 109.22 36.576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3k3"
+			(at 110.49 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 112.268 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
+			(at 110.49 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alternative" ""
+			(at 110.49 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22978"
+			(at 110.49 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" ""
+			(at 110.49 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" ""
+			(at 110.49 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e45dab10-9c5d-47dc-ab26-6be272307c3d")
+		)
+		(pin "1"
+			(uuid "1b92a6b6-8cd5-4379-8860-b450b183744c")
+		)
+		(instances
+			(project "hw-openmower-sabo"
+				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
+					(reference "R113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 62.23 69.85 180)
 		(unit 1)
 		(body_style 1)
@@ -22688,7 +24003,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 101.6 0)
+		(at 135.89 100.33 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -22699,7 +24014,7 @@
 		(dnp no)
 		(uuid "a71967f9-a9cd-4a5c-b078-e2c091f60a61")
 		(property "Reference" "#PWR0110"
-			(at 135.89 107.95 0)
+			(at 135.89 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22710,7 +24025,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 133.35 0)
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22721,7 +24036,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 101.6 0)
+			(at 135.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22732,7 +24047,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 101.6 0)
+			(at 135.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22743,7 +24058,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 101.6 0)
+			(at 135.89 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28329,178 +29644,6 @@
 						(dnp yes)
 						(in_bom no)
 					)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 83.82 41.91)
-		(size 17.78 5.08)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "70835829-4d7b-44fe-b317-3d0661b3555d")
-		(property "Sheetname" "I2C-Shifter"
-			(at 92.71 41.402 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Sheetfile" "I2C-Shifter.kicad_sch"
-			(at 83.82 47.5746 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "HV" input
-			(at 101.6 43.18 0)
-			(uuid "d20c48c8-f75b-4799-8a95-3fddc98bdc1f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LV" input
-			(at 83.82 43.18 180)
-			(uuid "bc211256-8b73-4493-bd03-961589f86589")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SIG_HV" input
-			(at 101.6 45.72 0)
-			(uuid "71411980-0843-4768-ae28-3e86c1a4a143")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SIG_LV" input
-			(at 83.82 45.72 180)
-			(uuid "c7cf9921-2355-4c70-b362-e6fa0e8840e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "hw-openmower-sabo"
-				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
-					(page "15")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 83.82 52.07)
-		(size 17.78 5.08)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c99cf94f-6a2d-4647-8707-2b297ba56f04")
-		(property "Sheetname" "I2C-Shifter1"
-			(at 92.71 51.562 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Sheetfile" "I2C-Shifter.kicad_sch"
-			(at 83.82 57.7346 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "HV" input
-			(at 101.6 53.34 0)
-			(uuid "c90743ff-b36c-4102-9e2d-4d8b68d1e7e2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LV" input
-			(at 83.82 53.34 180)
-			(uuid "2b60e0c6-81f2-41dc-a0b3-d195edf04519")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SIG_HV" input
-			(at 101.6 55.88 0)
-			(uuid "9a97bd1c-6a84-47ad-9abc-f4017d34f8c4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SIG_LV" input
-			(at 83.82 55.88 180)
-			(uuid "df526b33-dbf4-43dc-8cd4-c6025b1f445b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "hw-openmower-sabo"
-				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/7a7dfcf0-39e0-4eb7-9f4b-f66d7afbe41f"
-					(page "16")
 				)
 			)
 		)

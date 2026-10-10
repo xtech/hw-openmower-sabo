@@ -61,7 +61,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.4,
           "min_island_area": 10.0,
           "min_thickness": 0.3,
           "pad_connection": 2,
@@ -1600,9 +1600,15 @@
           "label": "MPN",
           "name": "MPN",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part",
+          "name": "LCSC Part",
+          "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
@@ -1671,7 +1677,7 @@
         "uuid": "e12e8a63-1d1b-4736-9aba-a87a258b2b11"
       }
     ],
-    "used_designators": "S2\\-J3,Q3,Q5,Q7,Q9-12,U2,U12,U14-17,JP6,R2,R4,R87-88,R91-114,C2,C6-8,C52,C54,C60,C94,C97-98,C100-106,D3,D7,D11,D17,#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-183,J2-3,J10",
+    "used_designators": "S2\\-J3,Q3,Q5,Q7,Q9-12,U2,U12,U14-17,JP6,R2,R4,R87-88,R91-114,C2,C6-8,C52,C54,C60,C94,C97-98,C100-106,D3,D7,D11,D17,#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144-145,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-183,J2-3,J10",
     "variants": [
       {
         "name": "Series-I"
@@ -1737,14 +1743,6 @@
     [
       "dd64c4b9-f40c-48f2-9722-a05c0658867e",
       "RobotConnectorsSeries-2"
-    ],
-    [
-      "70835829-4d7b-44fe-b317-3d0661b3555d",
-      "I2C-Shifter"
-    ],
-    [
-      "c99cf94f-6a2d-4647-8707-2b297ba56f04",
-      "I2C-Shifter1"
     ]
   ],
   "text_variables": {
