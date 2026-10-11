@@ -1589,7 +1589,7 @@
 				)
 			)
 		)
-		(property "Value" "22uH"
+		(property "Value" "L"
 			(at 223.52 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +1792,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 155.194 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1824,7 +1824,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 149.86 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -1917,7 +1917,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "R"
 			(at 240.03 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2348,7 +2348,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "R"
 			(at 240.03 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2711,7 +2711,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF@50V"
+		(property "Value" "C"
 			(at 129.54 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2744,7 +2744,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 125.73 127 0)
 			(hide yes)
 			(show_name no)
@@ -2859,7 +2859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF@50V"
+		(property "Value" "C"
 			(at 276.86 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2892,7 +2892,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 273.05 127 0)
 			(hide yes)
 			(show_name no)
@@ -3007,7 +3007,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SS54"
+		(property "Value" "D_Schottky"
 			(at 209.55 133.0324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3133,7 +3133,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "680uF"
+		(property "Value" "C_Polarized"
 			(at 262.255 128.6509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3166,7 @@
 				)
 			)
 		)
-		(property "Description" "680uF 35V ±20% SMD,D10xL12.5mm Aluminum Electrolytic Capacitors"
+		(property "Description" "Polarized capacitor"
 			(at 259.08 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3291,7 +3291,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "C"
 			(at 187.96 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)

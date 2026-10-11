@@ -478,7 +478,7 @@
 							)
 						)
 					)
-					(number "9"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2943,7 +2943,7 @@
 				)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 105.41 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3067,7 +3067,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 64.77 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3099,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 64.77 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3190,7 +3190,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 112.522 171.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,7 +3222,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -3314,7 +3314,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2065CDBVR"
+		(property "Value" "TPS2065CDBV"
 			(at 82.55 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3618,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 63.5 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3650,7 +3650,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3742,7 +3742,7 @@
 				)
 			)
 		)
-		(property "Value" "300"
+		(property "Value" "R"
 			(at 227.33 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +3946,7 @@
 				)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 105.41 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,29 +4103,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type A connector, stacked"
-			(at 73.66 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "FT Rotation Offset" "0"
-			(at 73.66 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alternative" ""
+		(property "Description" "XUNPU USB-269-BRW, USB Type A connector, stacked"
 			(at 73.66 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4137,28 +4115,6 @@
 			)
 		)
 		(property "LCSC Part #" "C720548"
-			(at 73.66 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" ""
-			(at 73.66 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" ""
 			(at 73.66 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4190,7 +4146,7 @@
 		(pin "2"
 			(uuid "8ae2f754-79ef-444e-9192-56bfd7c75185")
 		)
-		(pin "9"
+		(pin "SH"
 			(uuid "39493453-11dc-4abc-a6e2-7b03ce7d0377")
 		)
 		(pin "8"
@@ -4227,7 +4183,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 231.14 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4259,7 +4215,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 231.14 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -4352,7 +4308,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 82.55 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4384,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4873,7 +4829,7 @@
 				)
 			)
 		)
-		(property "Value" "300"
+		(property "Value" "R"
 			(at 227.33 223.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,6 +5184,42 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Package" "None"
+			(at 254 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "HR911130A"
+			(at 254 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "HanRun"
+			(at 254 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
 			)
 		)
 		(pin "4"

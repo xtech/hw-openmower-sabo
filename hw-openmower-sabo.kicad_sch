@@ -2055,229 +2055,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Fan_1"
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "M"
-				(at 2.54 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Fan"
-				(at 2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Fan"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Fan Motor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "PinHeader*P2.54mm* TerminalBlock*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Fan_1_0_1"
-				(arc
-					(start 0 3.81)
-					(mid -0.0015 0.9048)
-					(end -2.54 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 4.572) (xy 0 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 4.2672) (xy 0 4.6228)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 1.016)
-					(radius 3.2512)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 -0.508)
-					(mid 0 1.0618)
-					(end 2.54 -0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.2352) (xy 0 -2.6416)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy 0 -4.572)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 -0.508)
-					(mid 0.047 0.9315)
-					(end 0 3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Fan_1_1_1"
-				(pin passive line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Jumper:Jumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -7957,7 +7734,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 243.84 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,7 +7766,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 243.84 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -8190,7 +7967,7 @@
 				)
 			)
 		)
-		(property "Description" "Direct Insert 2.54mm 6mm 16P 3mm 2.54mm Double Row 2x8P Plugin,P=2.54mm  Pin Headers ROHS"
+		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 326.39 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8638,7 +8415,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Fan_1")
 		(lib_id "Motor:Fan")
 		(at 351.79 77.47 0)
 		(unit 1)
@@ -8885,7 +8661,7 @@
 				)
 			)
 		)
-		(property "Value" "SS54"
+		(property "Value" "D_Schottky"
 			(at 145.034 225.044 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8917,7 +8693,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 140.97 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -9189,7 +8965,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 254 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9222,7 +8998,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 250.19 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -9452,7 +9228,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 276.098 99.6566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9485,7 +9261,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 274.32 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9632,7 +9408,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 375.92 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -9708,7 +9484,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "R"
 			(at 311.15 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9740,7 +9516,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 311.15 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9831,7 +9607,7 @@
 				)
 			)
 		)
-		(property "Value" "SS54"
+		(property "Value" "D_Schottky"
 			(at 145.288 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +9639,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 140.97 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -10403,7 +10179,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 76.2 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 73.66 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11214,7 +10990,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "R"
 			(at 58.42 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11246,7 +11022,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11371,7 +11147,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 317.5 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11605,7 +11381,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 351.79 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -11650,7 +11426,7 @@
 				)
 			)
 		)
-		(property "Value" "MOW Fuse 9A MT"
+		(property "Value" "Fuse"
 			(at 24.13 217.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11682,7 +11458,7 @@
 				)
 			)
 		)
-		(property "Description" "Glass Tube Fuse 4A D5.2xL20mm  Disposable fuses ROHS"
+		(property "Description" "Fuse"
 			(at 24.13 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -11929,7 +11705,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 297.18 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12007,7 +11783,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 369.57 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -12086,7 +11862,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 342.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12200,7 +11976,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "R"
 			(at 281.94 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12232,7 +12008,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 281.94 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12346,7 +12122,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "R"
 			(at 336.55 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12378,7 +12154,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 336.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12491,7 +12267,7 @@
 				)
 			)
 		)
-		(property "Value" "0.05"
+		(property "Value" "R"
 			(at 189.23 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12523,7 +12299,7 @@
 				)
 			)
 		)
-		(property "Description" "3W 50mΩ Current Sense Resistor SMD ±1% ±50ppm/℃ 2512 Current Sense Resistors / Shunt Resistors ROHS"
+		(property "Description" "Resistor"
 			(at 189.23 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12840,7 +12616,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 337.82 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -12886,7 +12662,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 330.708 99.6566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12919,7 +12695,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 328.93 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -13380,7 +13156,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode"
 			(at 288.29 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13494,7 +13270,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Molex 470531000"
+		(property "Value" "Conn_01x04"
 			(at 383.54 102.235 0)
 			(hide yes)
 			(show_name no)
@@ -13528,7 +13304,7 @@
 				)
 			)
 		)
-		(property "Description" "1x4P 4P 1 2.54mm 4 Direct Insert Plugin,P=2.54mm  Wire To Board Connector ROHS"
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 386.08 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13714,7 +13490,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 209.804 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13746,7 +13522,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 213.36 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -13838,7 +13614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 18.542 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13871,7 +13647,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 25.4 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13995,7 +13771,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 379.73 101.6 0)
 			(hide yes)
 			(show_name no)

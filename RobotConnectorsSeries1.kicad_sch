@@ -7665,7 +7665,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 8 Circuits, without Snap-in"
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 69.85 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7844,7 +7844,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 8 Circuits, without Snap-in"
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 69.85 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8023,7 +8023,7 @@
 				)
 			)
 		)
-		(property "Description" "2.54mm 260℃@10S -40℃~+105℃ Direct Insert 3A Gold Brass 1kV 2x13P 13 2.54mm Simple cow constellation 2 Plugin,P=2.54mm  IDC Connectors ROHS"
+		(property "Description" "Generic connector, double row, 02x13, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 243.84 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8267,7 +8267,7 @@
 				)
 			)
 		)
-		(property "Description" "TE Connectivity AMP Connectors, AMPMODU System 50"
+		(property "Description" "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 191.77 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8567,7 +8567,7 @@
 				)
 			)
 		)
-		(property "Description" "2x4P 8P Micro-Fit(MX 3.0) Tin 3mm 4 -40℃~+105℃ 8.5A 2 3mm Brass Standing paste SMD,P=3mm Wire To Board Connector ROHS"
+		(property "Description" "Generic connectable mounting pin connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 243.84 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9108,7 +9108,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 8 Circuits, without Snap-in"
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 69.85 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9705,7 +9705,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 16 Circuits, without Snap-in"
+		(property "Description" "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 69.85 43.18 0)
 			(hide yes)
 			(show_name no)

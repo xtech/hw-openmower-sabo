@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 -4.95 0)
 		(layer "F.SilkS")
-		(uuid "e73c37d3-8145-4f85-9cba-e9278d38d958")
+		(uuid "b439238d-5673-4800-a43f-356cfd26aa09")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "MINI-USB-TH_C13453"
 		(at 0 4.95 0)
 		(layer "F.Fab")
-		(uuid "ef6dd033-a178-441a-a31e-c2d3cc680c33")
+		(uuid "b30ec436-fe9e-43b6-bb9e-dae795e69f45")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "098b602f-9af1-4baa-87d0-7c0bf40225cb")
+		(uuid "5ff6db0e-eb66-4c05-9ed4-ae613d8afa10")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bf199b71-c19a-41e4-9add-8f7bbdfa4411")
+		(uuid "509e3a50-b40d-4083-bac3-489c09cb4e2e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -60,7 +60,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "182a4190-2a8f-4f91-9f72-973ba9cf708a")
+		(uuid "6b8b64e6-d464-475d-bd78-5e120507da9f")
 	)
 	(fp_circle
 		(center -4.15 2.41)
@@ -71,7 +71,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "d6fe09d4-73cd-4495-96ee-a7ba0de07afc")
+		(uuid "eadad8f2-7935-468e-b334-f26002a89ba4")
 	)
 	(fp_circle
 		(center -1.6 0.95)
@@ -82,7 +82,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "f7dfcbfa-7ce2-4b25-823b-1d0632b33166")
+		(uuid "753dab10-aa4f-4a9a-8563-6a86a8fdfe6f")
 	)
 	(fp_circle
 		(center -0.8 -0.95)
@@ -93,7 +93,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "6090844c-3874-4250-9da2-4003aba909a8")
+		(uuid "2515072f-3e54-4bc3-840f-18ef74d70d92")
 	)
 	(fp_circle
 		(center 0 0.95)
@@ -104,7 +104,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "801f479e-c159-470b-9b8b-9451479a34cb")
+		(uuid "e88f337a-1157-484e-a82f-5b3c469bbc09")
 	)
 	(fp_circle
 		(center 0.8 -0.95)
@@ -115,7 +115,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "8fab5acd-9030-4085-941f-7e8dbb58cfa2")
+		(uuid "3df7e71a-7fe8-4673-9860-8a34cbc05573")
 	)
 	(fp_circle
 		(center 1.6 0.95)
@@ -126,12 +126,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "850a9aaa-7786-4c93-9b0b-3b853beea659")
+		(uuid "376674fb-bd56-472a-a09f-d25903152722")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "e0bdf99f-9de0-4b4d-85fb-f5bd901f05df")
+		(uuid "9722d76e-b8a4-4e1d-8f5a-168327d6a590")
 		(effects
 			(font
 				(size 1 1)
@@ -145,7 +145,7 @@
 		(drill 0.550012)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "73ad20b5-fd66-48c2-9071-1dbcd90f048e")
+		(uuid "b3f26122-4d7e-492d-8561-22b8c8f97054")
 	)
 	(pad "2" thru_hole circle
 		(at -0.8 -0.95)
@@ -153,7 +153,7 @@
 		(drill 0.550012)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "68773afc-5f6f-45ce-a1d0-cb0fce7a2574")
+		(uuid "51e8e058-5217-40fd-8c54-923ee2942825")
 	)
 	(pad "3" thru_hole circle
 		(at 0 0.95)
@@ -161,7 +161,7 @@
 		(drill 0.550012)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "d9a7358f-a8cd-4b38-8104-c6716ffbb3fe")
+		(uuid "5ce3b0a9-df38-4926-b446-bd1fbbd3d7e0")
 	)
 	(pad "4" thru_hole circle
 		(at 0.8 -0.95)
@@ -169,7 +169,7 @@
 		(drill 0.550012)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "41c899c9-56aa-4b0c-a508-b2aaffa4afaf")
+		(uuid "d23b8a63-7090-4b15-96c0-60a95fff5b5a")
 	)
 	(pad "5" thru_hole circle
 		(at 1.6 0.95)
@@ -177,23 +177,23 @@
 		(drill 0.550012)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ee8b4511-05e9-4b6d-b70b-0433fe95e606")
+		(uuid "c11b56bc-c4dd-4bbe-983c-bd1b09527109")
 	)
-	(pad "6" thru_hole rect
+	(pad "SH" thru_hole rect
 		(at -3.65 0)
 		(size 1 2)
 		(drill oval 0.550012 1.699997)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a5f85fc5-13ef-4319-aba1-e4162354101e")
+		(uuid "acc3589f-b820-4a51-a803-c7c5f8b15b25")
 	)
-	(pad "6" thru_hole rect
+	(pad "SH" thru_hole rect
 		(at 3.65 0)
 		(size 1 2)
 		(drill oval 0.550012 1.699997)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "2126d758-cd1d-415e-b03a-bfb6ff6e3a7e")
+		(uuid "d995b7b2-6ec1-466c-b98a-4eaed3137f21")
 	)
 	(embedded_fonts no)
 	(model "../easyeda2kicad.3dshapes/MINI-USB-TH_C13453.wrl"

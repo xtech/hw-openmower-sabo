@@ -2953,7 +2953,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF@6.3V"
+		(property "Value" "C"
 			(at 287.528 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3157,7 +3157,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "R"
 			(at 149.86 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3440,7 +3440,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 321.31 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +3473,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 325.12 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -3565,7 +3565,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8uH"
+		(property "Value" "L"
 			(at 219.71 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3690,7 +3690,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF@50V"
+		(property "Value" "C"
 			(at 87.63 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3723,7 +3723,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 83.82 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "local_DCDC:LM76005RNPR"
+		(property "Footprint" "nlbn:LM76005RNPR_C2866241"
 			(at 177.8 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4074,7 +4074,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "25k 0.1%"
+		(property "Value" "R"
 			(at 233.68 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4278,7 +4278,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED GREEN"
+		(property "Value" "LED"
 			(at 341.63 127.3174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4415,7 +4415,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "R"
 			(at 349.25 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4541,7 +4541,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF@50V"
+		(property "Value" "C"
 			(at 104.14 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4574,7 +4574,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 100.33 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4767,7 +4767,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 203.2 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4892,7 +4892,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF@6.3V"
+		(property "Value" "C"
 			(at 272.288 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5483,7 +5483,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "680uF"
+		(property "Value" "C_Polarized"
 			(at 334.645 119.7609 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5516,7 +5516,7 @@
 				)
 			)
 		)
-		(property "Description" "680uF 35V ±20% SMD,D10xL12.5mm Aluminum Electrolytic Capacitors"
+		(property "Description" "Polarized capacitor"
 			(at 331.47 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5799,7 +5799,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1uF@50V"
+		(property "Value" "C"
 			(at 342.9 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5832,7 +5832,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "Unpolarized capacitor"
 			(at 346.71 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6117,7 +6117,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 288.544 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6244,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 309.88 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6277,7 +6277,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 313.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6369,7 +6369,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "C"
 			(at 152.4 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6493,7 +6493,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF@6.3V"
+		(property "Value" "C"
 			(at 279.908 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6696,7 +6696,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF@6.3V"
+		(property "Value" "C"
 			(at 264.668 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,7 +6822,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470nF@50V"
+		(property "Value" "C"
 			(at 121.92 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6855,7 +6855,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 470nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 118.11 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7026,7 +7026,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "R"
 			(at 233.68 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,7 +7059,7 @@
 				)
 			)
 		)
-		(property "Description" "125mW Thin Film Resistor 150V ±25ppm/℃ ±0.1% 100kΩ 0805 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 231.14 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7152,7 +7152,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 340.36 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7185,7 +7185,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 337.82 134.62 0)
 			(hide yes)
 			(show_name no)

@@ -669,7 +669,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3570,7 +3570,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3581,7 +3581,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3618,7 +3618,7 @@
 					(start -0.508 0.508)
 					(end 0.508 -0.508)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3630,7 +3630,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3642,19 +3642,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3666,19 +3654,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3690,7 +3666,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3700,8 +3676,8 @@
 			)
 			(symbol "SolderJumper_2_Bridged_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -3718,8 +3694,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -5126,12 +5102,6 @@
 		(uuid "3c761870-982c-4385-9e61-f8511b660326")
 	)
 	(junction
-		(at 115.57 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3feb5c7c-711f-45fb-aafe-9a7f15e2966a")
-	)
-	(junction
 		(at 80.01 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5166,6 +5136,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70739dc3-2411-4932-a20f-3db745d388fd")
+	)
+	(junction
+		(at 115.57 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "719a8612-1fb9-4108-b0bd-5195ea06947d")
 	)
 	(junction
 		(at 204.47 57.15)
@@ -5694,6 +5670,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 93.98) (xy 219.71 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165e425e-aa1f-4f46-8811-6e7a6feeb3f0")
+	)
+	(wire
+		(pts
 			(xy 44.45 172.72) (xy 45.72 172.72)
 		)
 		(stroke
@@ -6094,16 +6080,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 187.96) (xy 115.57 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3edbd3eb-b17d-4ed7-9311-759a92c826eb")
-	)
-	(wire
-		(pts
 			(xy 151.13 -20.32) (xy 168.91 -20.32)
 		)
 		(stroke
@@ -6121,6 +6097,16 @@
 			(type default)
 		)
 		(uuid "40cb2fdf-9391-4558-a1f5-03dd70b4f1c7")
+	)
+	(wire
+		(pts
+			(xy 190.5 93.98) (xy 199.39 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d3da08-6ea7-465f-a36c-fbc012450451")
 	)
 	(wire
 		(pts
@@ -6444,16 +6430,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 187.96) (xy 116.84 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66c3a4ea-62f2-401e-9547-04a65ce53eff")
-	)
-	(wire
-		(pts
 			(xy 237.49 143.51) (xy 246.38 143.51)
 		)
 		(stroke
@@ -6484,16 +6460,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 93.98) (xy 219.71 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6768a153-9a69-4746-be10-8078397382a6")
-	)
-	(wire
-		(pts
 			(xy 106.68 33.02) (xy 83.82 33.02)
 		)
 		(stroke
@@ -6511,6 +6477,16 @@
 			(type default)
 		)
 		(uuid "69fe59b1-97be-42f9-ad1d-b4e40d657baf")
+	)
+	(wire
+		(pts
+			(xy 115.57 189.23) (xy 115.57 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a00e3f8-6482-4a72-b39c-ea4ab1ac4b04")
 	)
 	(wire
 		(pts
@@ -6602,6 +6578,16 @@
 		)
 		(uuid "74af15c1-3279-4acb-9f2c-346595027e59")
 	)
+	(wire
+		(pts
+			(xy 115.57 189.23) (xy 116.84 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75461332-6ca7-4948-a8fa-18a3786ccf88")
+	)
 	(bus
 		(pts
 			(xy 44.45 63.5) (xy 44.45 62.23)
@@ -6621,6 +6607,16 @@
 			(type default)
 		)
 		(uuid "76ea997a-d427-48f7-9f69-d17e3480a7b3")
+	)
+	(wire
+		(pts
+			(xy 116.84 189.23) (xy 116.84 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c1340e-d0d3-4376-b1e0-4c10762d63e1")
 	)
 	(wire
 		(pts
@@ -6954,6 +6950,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 187.96) (xy 114.3 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a18f2894-93ca-4351-95bd-3d3628d866a3")
+	)
+	(wire
+		(pts
 			(xy 55.88 182.88) (xy 55.88 184.15)
 		)
 		(stroke
@@ -6961,16 +6967,6 @@
 			(type default)
 		)
 		(uuid "a1a4533b-1808-4649-9249-8c0443ef591a")
-	)
-	(wire
-		(pts
-			(xy 115.57 187.96) (xy 115.57 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1a99f62-8a5c-4bad-a852-17927684f6e6")
 	)
 	(wire
 		(pts
@@ -6991,16 +6987,6 @@
 			(type default)
 		)
 		(uuid "a25d9bdb-1c08-4dd4-8113-7e2466227192")
-	)
-	(wire
-		(pts
-			(xy 190.5 93.98) (xy 200.66 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a26c2603-18bd-4804-a894-528f9ba7c8bd")
 	)
 	(polyline
 		(pts
@@ -7371,6 +7357,16 @@
 			(type default)
 		)
 		(uuid "c0bc237e-602d-4df4-a576-dccee38ab30e")
+	)
+	(wire
+		(pts
+			(xy 114.3 189.23) (xy 115.57 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1122add-4e69-49e6-800d-fab76d42ef33")
 	)
 	(wire
 		(pts
@@ -8777,7 +8773,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 190.5 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8809,7 +8805,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8891,7 +8887,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 273.05 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9034,7 +9030,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 168.148 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9176,7 +9172,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 167.64 -53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9208,7 +9204,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 167.64 -48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9852,7 +9848,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 256.54 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9884,7 +9880,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10054,7 +10050,7 @@
 				)
 			)
 		)
-		(property "Value" "120"
+		(property "Value" "R"
 			(at 176.53 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10086,7 +10082,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10178,7 +10174,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 74.422 168.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10302,7 +10298,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2065CDBVR"
+		(property "Value" "TPS2065CDBV"
 			(at 55.88 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10761,7 +10757,7 @@
 				)
 			)
 		)
-		(property "Value" "3k3"
+		(property "Value" "R"
 			(at 219.71 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10793,7 +10789,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 219.71 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10885,7 +10881,7 @@
 				)
 			)
 		)
-		(property "Value" "120"
+		(property "Value" "R"
 			(at 219.71 120.142 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10917,7 +10913,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 219.71 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -11009,7 +11005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 263.906 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11042,7 +11038,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 262.89 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11134,7 +11130,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 251.206 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11588,7 +11584,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 188.722 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11621,7 +11617,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11745,28 +11741,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Mini Type B connector"
-			(at 114.3 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Silk" "USB"
-			(at 114.554 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alternative" ""
+		(property "Description" "920-462A2021Y10102, USB Mini Type B connector"
 			(at 114.3 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11778,28 +11753,6 @@
 			)
 		)
 		(property "LCSC Part #" "C13453"
-			(at 114.3 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" ""
-			(at 114.3 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" ""
 			(at 114.3 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11825,7 +11778,7 @@
 		(pin "1"
 			(uuid "12398ac5-1ad1-4c43-8260-cfad7c5cbff6")
 		)
-		(pin "6"
+		(pin "SH"
 			(uuid "de4209ed-4f71-4aec-a766-3cbcc2d24768")
 		)
 		(instances
@@ -11937,7 +11890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 247.65 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12470,7 +12423,7 @@
 				)
 			)
 		)
-		(property "Value" "3k3"
+		(property "Value" "R"
 			(at 256.54 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12502,7 +12455,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 256.54 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12594,7 +12547,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 238.506 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12627,7 +12580,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 237.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12907,7 +12860,7 @@
 				)
 			)
 		)
-		(property "Description" "2x4P 8P Micro-Fit(MX 3.0) Tin 3mm 4 -40℃~+105℃ 8.5A 2 3mm Brass Standing paste SMD,P=3mm Wire To Board Connector ROHS"
+		(property "Description" "Generic connectable mounting pin connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 76.2 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13217,7 +13170,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 244.094 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13593,7 +13546,7 @@
 				)
 			)
 		)
-		(property "Value" "3k3"
+		(property "Value" "R"
 			(at 190.5 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13625,7 +13578,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 190.5 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13706,7 +13659,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470nF@25V"
+		(property "Value" "C"
 			(at 67.564 170.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13830,7 +13783,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 55.626 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13862,7 +13815,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 55.88 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13953,7 +13906,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x12_Odd_Even"
+		(property "Value" "Conn_02x13_Odd_Even"
 			(at 198.374 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13985,7 +13938,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex 2.0mm Pitch, Milli-Grid, Dual Row, Vertical"
+		(property "Description" "Generic connector, double row, 02x13, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 196.85 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14336,7 +14289,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 84.582 170.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14369,7 +14322,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 87.63 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14538,7 +14491,7 @@
 				)
 			)
 		)
-		(property "Value" "120"
+		(property "Value" "R"
 			(at 234.95 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14570,7 +14523,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 234.95 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14662,7 +14615,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 18.034 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14695,7 +14648,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 30.48 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14787,7 +14740,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 219.71 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14819,7 +14772,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 219.71 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -15067,7 +15020,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903DR"
+		(property "Value" "LM2903"
 			(at 222.25 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15431,7 +15384,7 @@
 				)
 			)
 		)
-		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 16 Circuits, without Snap-in"
+		(property "Description" "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 76.2 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15587,7 +15540,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 127 -53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15619,7 +15572,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 127 -48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15742,7 +15695,7 @@
 				)
 			)
 		)
-		(property "Description" "2x4P 8P Micro-Fit(MX 3.0) Tin 3mm 4 -40℃~+105℃ 8.5A 2 3mm Brass Standing paste SMD,P=3mm Wire To Board Connector ROHS"
+		(property "Description" "Generic connectable mounting pin connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 76.2 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15952,6 +15905,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C48940325"
+			(at 142.24 12.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "9"
 			(uuid "a46d358e-7dad-402a-a751-13be0050b752")
 		)
@@ -16028,7 +15992,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 40.64 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16060,7 +16024,7 @@
 				)
 			)
 		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
+		(property "Description" "Resistor"
 			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)

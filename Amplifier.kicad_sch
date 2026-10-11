@@ -1505,7 +1505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5"
+		(property "Footprint" "nlbn:MAX98357AETE_T_C910544"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1676,7 +1676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "R"
 			(at 106.68 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1801,7 +1801,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF@6.3V"
+		(property "Value" "C"
 			(at 72.898 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2005,7 +2005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "R"
 			(at 106.68 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,7 +2209,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "R"
 			(at 123.19 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2413,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "R"
 			(at 123.19 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2540,7 +2540,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "C"
 			(at 77.47 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,7 +2573,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 81.28 71.12 0)
 			(hide yes)
 			(show_name no)

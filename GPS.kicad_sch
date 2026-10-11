@@ -160,7 +160,7 @@
 				(offset 1.016)
 				(hide yes)
 			)
-			(exclude_from_sim yes)
+			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
@@ -277,6 +277,7 @@
 		)
 		(symbol "Transistor_FET:BSS138"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -508,7 +509,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -1762,7 +1763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "local_Connectors:UM9XX_WitMotion Sabo"
+		(property "Footprint" "xtech:UM9XX_WitMotion"
 			(at 184.15 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -1972,7 +1973,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "R"
 			(at 217.424 103.124 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2004,7 +2005,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "Resistor"
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2097,7 +2098,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "R"
 			(at 141.478 117.4366 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2130,7 +2131,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 139.7 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2245,7 +2246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMA_Mount"
+		(property "Value" "MountingHole_Pad"
 			(at 127 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2356,7 +2357,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "R"
 			(at 147.32 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2388,7 +2389,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2514,7 +2515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "xtech:Dummy_GPS_2x6PH"
+		(property "Footprint" "xtech:Dummy"
 			(at 354.33 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -2621,7 +2622,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "BSS138"
 			(at 164.846 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2657,7 +2658,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "-55℃~+150℃ 1 N-channel 1.45V 1.4W 30V 48mΩ@2.5V 5.7A 50pF 630pF 75pF 7nC@10V N-Channel SOT-23-3L MOSFETs ROHS"
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
 			(at 160.02 107.95 0)
 			(hide yes)
 			(show_name no)
