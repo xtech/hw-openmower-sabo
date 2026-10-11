@@ -5992,6 +5992,12 @@
 		(uuid "5775f046-f778-46b5-99f3-c8facb24e737")
 	)
 	(junction
+		(at 107.95 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59a58697-cb2c-4562-852a-ec6e65f963ca")
+	)
+	(junction
 		(at 99.06 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6248,6 +6254,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb29ca25-eedd-4d82-8d9e-7bf9b0665ae5")
+	)
+	(junction
+		(at 110.49 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be973792-f74f-4f91-9dbf-8b10c5c6c4b0")
 	)
 	(junction
 		(at 205.74 154.94)
@@ -6581,7 +6593,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 49.53) (xy 116.84 49.53)
+			(xy 86.36 49.53) (xy 107.95 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8011,6 +8023,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 52.07) (xy 116.84 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "532df646-1c76-4e2a-8070-31710d5ed9ca")
+	)
+	(wire
+		(pts
 			(xy 147.32 259.08) (xy 147.32 262.89)
 		)
 		(stroke
@@ -8101,7 +8123,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 52.07) (xy 116.84 52.07)
+			(xy 86.36 52.07) (xy 110.49 52.07)
 		)
 		(stroke
 			(width 0)
@@ -9498,6 +9520,16 @@
 			(type default)
 		)
 		(uuid "ac90fc5f-c26f-4200-94bd-343b3735008b")
+	)
+	(wire
+		(pts
+			(xy 107.95 49.53) (xy 116.84 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acd78bf4-5322-43e1-b980-e4fb1187e751")
 	)
 	(bus
 		(pts
@@ -12983,7 +13015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+		(property "Footprint" "nlbn:TCA9535RTWR_C129354"
 			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
