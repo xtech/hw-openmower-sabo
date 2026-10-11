@@ -47289,7 +47289,7 @@
 				(pins "175" "177" "181" "183" "187" "189" "193" "195")
 			)
 		)
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 20.5 -35.7)
@@ -105169,6 +105169,14 @@
 		(path "/78ad2af8-2ce7-400e-96ed-be2510424c83/29eada3a-98a7-4763-b74a-683971c79d98")
 		(sheetname "/Amplifier/")
 		(sheetfile "Amplifier.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "16" "14" "4" "2" "3" "15" "11" "7" "8" "17" "5" "6" "12" "13"
+					"9" "10"
+				)
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.1061 -1.5001)

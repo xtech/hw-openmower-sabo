@@ -8485,7 +8485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "local_SODIMM:2_2013289_1"
+		(property "Footprint" "xcore:xcore"
 			(at 192.278 170.434 0)
 			(hide yes)
 			(show_name no)
@@ -9257,7 +9257,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "local_SODIMM:2_2013289_1"
+		(property "Footprint" "xcore:xcore"
 			(at 88.138 91.694 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "local_SODIMM:2_2013289_1"
+		(property "Footprint" "xcore:xcore"
 			(at 262.128 183.134 0)
 			(hide yes)
 			(show_name no)
@@ -10801,7 +10801,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "local_SODIMM:2_2013289_1"
+		(property "Footprint" "xcore:xcore"
 			(at 263.398 122.174 0)
 			(hide yes)
 			(show_name no)
@@ -11571,7 +11571,7 @@
 				)
 			)
 		)
-		(property "Footprint" "local_SODIMM:2_2013289_1"
+		(property "Footprint" "xcore:xcore"
 			(at 86.868 183.134 0)
 			(hide yes)
 			(show_name no)
