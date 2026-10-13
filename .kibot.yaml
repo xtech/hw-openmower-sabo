@@ -1,0 +1,206 @@
+kibot:
+  version: 1
+
+# Standard outputs (documentation + fabrication data) for hw-openmower-sabo.
+#
+# Usage:            ./run-kibot-docker.sh
+# Single output:    ./run-kibot-docker.sh -o pcbdraw_png_top
+#
+# IMPORTANT: -e/--schematic must be given, because the repo contains several .kicad_sch
+# files (Amp/PSU/Charger/... as sub-sheets). Root sheet = hw-openmower-sabo.kicad_sch.
+
+preflight:
+  run_erc: false
+  run_drc: false
+  # Export the XML netlist (kicad-cli) - the 'bom' output needs it for custom fields like 'JLC'.
+  # Deliberately NOT set: 'set_text_variables' - that preflight writes git_version into
+  # .kicad_pro and strips properties from .kicad_pcb, i.e. it modifies the working tree
+  # (wanted in CI, annoying for local work).
+  update_xml: true
+
+filters:
+  - name: only_fitted
+    type: 'generic'
+    comment: 'Hide parts that are not fitted / are only meant for bench tests'
+    keys: ["do not place", "DNP", "bench_test"]
+    exclude_config: true
+    exclude_value: true
+
+outputs:
+  # ---------------- Documentation ----------------
+  - name: 'pdf_sch_print'
+    comment: 'Schematic as PDF'
+    type: 'pdf_sch_print'
+    dir: 'release'
+    options:
+      dnf_filter: only_fitted
+
+  - name: 'pcbdraw_png_top'
+    comment: '2D view of the top side (PNG)'
+    type: 'pcbdraw'
+    dir: 'release'
+    options: &pcbdraw_opts
+      format: 'png'
+      output: '%f_top.%x'
+      dnf_filter: only_fitted
+
+  - name: 'pcbdraw_png_bottom'
+    comment: '2D view of the bottom side (PNG)'
+    type: 'pcbdraw'
+    dir: 'release'
+    options:
+      <<: *pcbdraw_opts
+      bottom: true
+      output: '%f_bottom.%x'
+
+  - name: 'pcbdraw_svg_top'
+    comment: '2D view of the top side (SVG)'
+    type: 'pcbdraw'
+    dir: 'release'
+    options:
+      <<: *pcbdraw_opts
+      format: 'svg'
+
+  - name: 'pcbdraw_svg_bottom'
+    comment: '2D view of the bottom side (SVG)'
+    type: 'pcbdraw'
+    dir: 'release'
+    options:
+      <<: *pcbdraw_opts
+      bottom: true
+      format: 'svg'
+      output: '%f_bottom.%x'
+
+  - name: 'render_3d_top'
+    comment: '3D view from the top'
+    type: 'render_3d'
+    dir: 'release'
+    options:
+      rotate_x: 0
+      rotate_z: 0
+      ray_tracing: false
+      output: '%f-3D_top.%x'
+
+  - name: 'render_3d_bottom'
+    comment: '3D view from the bottom'
+    type: 'render_3d'
+    dir: 'release'
+    options:
+      rotate_x: 180
+      rotate_z: 0
+      ray_tracing: false
+      output: '%f-3D_bottom.%x'
+
+  - name: 'ibom'
+    comment: 'Interactive HTML bill of materials'
+    type: 'ibom'
+    dir: 'release'
+    # Off by default: KiBot 1.9.1 crashes during netlist generation for this project
+    #   (AttributeError: NoneType has no attribute fname, v5_sch.py save_netlist_components)
+    # Try it explicitly with: ./run-kibot-docker.sh -o ibom
+    run_by_default: false
+    options:
+      dnf_filter: only_fitted
+      highlight_pin1: true
+
+  # ---------------- Fabrication data ----------------
+  - name: 'bom'
+    comment: 'Bill of materials (KiBoM, CSV)'
+    type: 'kibom'
+    dir: 'release'
+    options:
+      format: CSV
+      number: 1
+      output: '%f_bom_jlc.%x'
+      conf:
+        ref_separator: ','
+        hide_pcb_info: true
+        columns:
+          - field: Value
+            name: Comment
+          - field: References
+            name: Designator
+          - Footprint
+          - field: JLC
+            name: 'LCSC Part #'
+
+  - name: 'position'
+    comment: 'Pick & place positions (CSV)'
+    type: position
+    dir: 'release'
+    options:
+      output: '%f_cpl_jlc.%x'
+      format: CSV
+      units: millimeters
+      separate_files_for_front_and_back: false
+      only_smd: false
+      use_aux_axis_as_origin: false
+      columns:
+        - id: Ref
+          name: Designator
+        - Val
+        - Package
+        - id: PosX
+          name: 'Mid X'
+        - id: PosY
+          name: 'Mid Y'
+        - id: Rot
+          name: Rotation
+        - id: Side
+          name: Layer
+
+  - name: 'gerbers'
+    comment: 'Gerbers (JLCPCB compatible)'
+    type: gerber
+    dir: 'release'
+    options: &gerber_options
+      exclude_edge_layer: true
+      exclude_pads_from_silkscreen: true
+      plot_sheet_reference: false
+      plot_footprint_refs: true
+      plot_footprint_values: false
+      force_plot_invisible_refs_vals: false
+      tent_vias: true
+      use_protel_extensions: false
+      create_gerber_job_file: false
+      disable_aperture_macros: true
+      gerber_precision: 4.6
+      use_gerber_x2_attributes: false
+      use_gerber_net_attributes: false
+      line_width: 0.1
+      subtract_mask_from_silk: true
+      inner_extension_pattern: '.g%n'
+    layers:
+      - copper
+      - F.Silkscreen
+      - B.Silkscreen
+      - F.Mask
+      - B.Mask
+      - F.Paste
+      - B.Paste
+      - Edge.Cuts
+
+  - name: 'drill'
+    comment: 'Drill/rout data (Excellon)'
+    type: excellon
+    dir: 'release'
+    options:
+      pth_and_npth_single_file: false
+      pth_id: '-PTH'
+      npth_id: '-NPTH'
+      metric_units: true
+      map: gerber
+      route_mode_for_oval_holes: false
+      output: '%f_drill%i.%x'
+
+  - name: 'fabrication_zip'
+    comment: 'ZIP with gerber and drill files'
+    type: compress
+    dir: 'release'
+    options:
+      output: '%f_fabrication.zip'
+      files:
+        - from_output: gerbers
+          dest: /
+        - from_output: drill
+          dest: /

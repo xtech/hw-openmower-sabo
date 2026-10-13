@@ -1,0 +1,57 @@
+kibot:
+  version: 1
+
+# Visual diff (KiBot 'diff') of the CURRENT working files against a git revision.
+#
+# Note: new_type is 'current' -> the working tree (including uncommitted changes!) is compared
+# against 'old' (the git ref). Nothing has to be committed.
+# Local usage:  ./run-kibot-diff.sh [-r <git-ref>]
+# CI usage:     kibot -c hw-openmower-sabo-diff.kibot.yaml -b ... -e ...
+#
+# Lines carrying the marker '# DIFF_REF' are rewritten by run-kibot-diff.sh.
+
+preflight:
+  run_erc: false
+  run_drc: false
+
+outputs:
+  - name: 'diff_sch'
+    comment: 'Schematic diff vs. git ref'
+    type: 'diff'
+    dir: 'diff/sch'
+    options:
+      old: 'HEAD'                  # DIFF_REF
+      old_type: 'git'
+      new_type: 'current'
+      pcb: false
+      only_different: true
+
+  - name: 'diff_pcb'
+    comment: 'PCB diff vs. git ref (zones filled)'
+    type: 'diff'
+    dir: 'diff/pcb'
+    options:
+      old: 'HEAD'                  # DIFF_REF
+      old_type: 'git'
+      new_type: 'current'
+      pcb: true
+      only_different: true
+
+  - name: 'diff_pcb_no_fills'
+    comment: 'PCB diff vs. git ref (zones unfilled - makes layout/structure changes visible)'
+    type: 'diff'
+    dir: 'diff/pcb_no_fills'
+    # Off by default, because the run would take twice as long.
+    # On request only:  ./run-kibot-diff.sh -z
+    # Useful when zones/copper are changed (vias, thermals, pours). For pure footprint/pad
+    # edits both views look identical (only_different shows changes only, and in that case
+    # the zone fill is not part of either image).
+    run_by_default: false
+    options:
+      old: 'HEAD'                  # DIFF_REF
+      old_type: 'git'
+      new_type: 'current'
+      pcb: true
+      only_different: true
+      zones: 'unfill'
+      cache_dir: '.kibot-cache/no_fills'

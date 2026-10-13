@@ -34,6 +34,14 @@ production/backups/*
 components/extern/tmp/
 
 release/
+
+# KiBot: lokale Diff-Ausgaben und Caches
+diff/
+.kibot-diff.run.yaml
+.kibot-cache/
+config.kibom.ini
+/hw-openmower-sabo.xml
+*.kicad_pro-bak
 production/OpenMower_SABO_Mainboard_for_Series_I__II_v*.zip
 production/OpenMower_SABO_Carrierboard_for_Series_I__II_v*.zip
 production/netlist.ipc
