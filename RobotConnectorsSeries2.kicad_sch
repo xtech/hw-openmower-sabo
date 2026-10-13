@@ -8773,7 +8773,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 190.5 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8805,7 +8805,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 190.5 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8887,7 +8887,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 273.05 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9030,7 +9030,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 168.148 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +9172,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 167.64 -53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9204,7 +9204,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 167.64 -48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9848,7 +9848,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 256.54 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9880,7 +9880,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10050,7 +10050,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "120"
 			(at 176.53 121.412 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10082,7 +10082,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
 			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10174,7 +10174,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "470nF@25V"
 			(at 74.422 168.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10298,7 +10298,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2065CDBV"
+		(property "Value" "TPS2065CDBVR"
 			(at 55.88 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10757,7 +10757,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3k3"
 			(at 219.71 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10789,7 +10789,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 219.71 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10881,7 +10881,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "120"
 			(at 219.71 120.142 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10913,7 +10913,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
 			(at 219.71 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -11005,7 +11005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 263.906 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11038,7 +11038,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 262.89 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11130,7 +11130,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 251.206 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11584,7 +11584,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 188.722 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11617,7 +11617,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 187.96 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11741,7 +11741,7 @@
 				)
 			)
 		)
-		(property "Description" "920-462A2021Y10102, USB Mini Type B connector"
+		(property "Description" "USB Mini Type B connector"
 			(at 114.3 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11890,7 +11890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 247.65 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12423,7 +12423,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3k3"
 			(at 256.54 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +12455,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 256.54 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12547,7 +12547,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 238.506 155.194 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12580,7 +12580,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 237.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12860,7 +12860,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connectable mounting pin connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x4P 8P Micro-Fit(MX 3.0) Tin 3mm 4 -40℃~+105℃ 8.5A 2 3mm Brass Standing paste SMD,P=3mm Wire To Board Connector ROHS"
 			(at 76.2 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13170,7 +13170,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 244.094 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13546,7 +13546,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3k3"
 			(at 190.5 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13578,7 +13578,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 3.3kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 190.5 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13659,7 +13659,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "470nF@25V"
 			(at 67.564 170.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13783,7 +13783,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 55.626 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13815,7 +13815,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
 			(at 55.88 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -14289,7 +14289,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 84.582 170.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14322,7 +14322,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 87.63 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14491,7 +14491,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "120"
 			(at 234.95 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14523,7 +14523,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 120Ω 0603 Chip Resistor - Surface Mount ROHS"
 			(at 234.95 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14615,7 +14615,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 18.034 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14648,7 +14648,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 30.48 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14740,7 +14740,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 219.71 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14772,7 +14772,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 219.71 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -15020,7 +15020,7 @@
 				)
 			)
 		)
-		(property "Value" "LM2903"
+		(property "Value" "LM2903DR"
 			(at 222.25 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15384,7 +15384,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Molex Mini-Fit Jr. Vertical Header, 4.20mm Pitch, Dual Row, 16 Circuits, without Snap-in"
 			(at 76.2 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15540,7 +15540,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 127 -53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15572,7 +15572,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 127 -48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15695,7 +15695,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connectable mounting pin connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "2x4P 8P Micro-Fit(MX 3.0) Tin 3mm 4 -40℃~+105℃ 8.5A 2 3mm Brass Standing paste SMD,P=3mm Wire To Board Connector ROHS"
 			(at 76.2 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15992,7 +15992,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 40.64 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16024,7 +16024,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
 			(at 40.64 177.8 0)
 			(hide yes)
 			(show_name no)

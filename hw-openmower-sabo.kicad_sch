@@ -7734,7 +7734,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 243.84 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7766,7 +7766,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/℃ ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
 			(at 243.84 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -7967,7 +7967,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Direct Insert 2.54mm 6mm 16P 3mm 2.54mm Double Row 2x8P Plugin,P=2.54mm  Pin Headers ROHS"
 			(at 326.39 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8661,7 +8661,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS54"
 			(at 145.034 225.044 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +8965,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 254 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,7 +8998,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 250.19 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -9228,7 +9228,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 276.098 99.6566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9484,7 +9484,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1k"
 			(at 311.15 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9516,7 +9516,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 311.15 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9607,7 +9607,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "SS54"
 			(at 145.288 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10179,7 +10179,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 76.2 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10212,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
 			(at 73.66 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -10990,7 +10990,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1k"
 			(at 58.42 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11022,7 +11022,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 58.42 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11426,7 +11426,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "MOW Fuse 9A MT"
 			(at 24.13 217.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11458,7 +11458,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse"
+		(property "Description" "Glass Tube Fuse 4A D5.2xL20mm  Disposable fuses ROHS"
 			(at 24.13 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -11976,7 +11976,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "150"
 			(at 281.94 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12122,7 +12122,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "150"
 			(at 336.55 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12267,7 +12267,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "0.05"
 			(at 189.23 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12299,7 +12299,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "3W 50mΩ Current Sense Resistor SMD ±1% ±50ppm/℃ 2512 Current Sense Resistors / Shunt Resistors ROHS"
 			(at 189.23 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12662,7 +12662,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 330.708 99.6566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13270,7 +13270,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "Molex 470531000"
 			(at 383.54 102.235 0)
 			(hide yes)
 			(show_name no)
@@ -13304,7 +13304,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "1x4P 4P 1 2.54mm 4 Direct Insert Plugin,P=2.54mm  Wire To Board Connector ROHS"
 			(at 386.08 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -13490,7 +13490,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 209.804 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13522,7 +13522,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 213.36 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -13614,7 +13614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 18.542 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13647,7 +13647,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 25.4 31.75 0)
 			(hide yes)
 			(show_name no)

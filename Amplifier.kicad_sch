@@ -1676,7 +1676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1M"
 			(at 106.68 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1801,7 +1801,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100uF@6.3V"
 			(at 72.898 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2005,7 +2005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1M"
 			(at 106.68 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,7 +2209,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1M"
 			(at 123.19 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2413,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "0R"
 			(at 123.19 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2540,7 +2540,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 77.47 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,7 +2573,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 81.28 71.12 0)
 			(hide yes)
 			(show_name no)

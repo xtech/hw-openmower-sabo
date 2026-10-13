@@ -2943,7 +2943,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "470nF@25V"
 			(at 105.41 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3067,7 +3067,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 64.77 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3099,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
 			(at 64.77 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3190,7 +3190,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 112.522 171.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,7 +3222,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -3618,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 63.5 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3650,7 +3650,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3742,7 +3742,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "300"
 			(at 227.33 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +3946,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "470nF@25V"
 			(at 105.41 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4103,7 @@
 				)
 			)
 		)
-		(property "Description" "XUNPU USB-269-BRW, USB Type A connector, stacked"
+		(property "Description" "USB Type A connector, stacked"
 			(at 73.66 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4183,7 +4183,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "100nF"
 			(at 231.14 194.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4215,7 +4215,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "50V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC"
 			(at 231.14 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -4308,7 +4308,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 82.55 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4340,7 +4340,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4829,7 +4829,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "300"
 			(at 227.33 223.52 90)
 			(show_name no)
 			(do_not_autoplace no)

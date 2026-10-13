@@ -8474,7 +8474,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "xcore"
+		(property "Value" "SODIMM 204P"
 			(at 204.47 137.7949 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9246,7 +9246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "xcore"
+		(property "Value" "SODIMM 204P"
 			(at 101.6 62.8649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +10018,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "xcore"
+		(property "Value" "SODIMM 204P"
 			(at 276.86 164.4649 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10790,7 +10790,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "xcore"
+		(property "Value" "SODIMM 204P"
 			(at 276.86 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11561,7 +11561,7 @@
 				)
 			)
 		)
-		(property "Value" "xcore"
+		(property "Value" "SODIMM 204P"
 			(at 87.63 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
