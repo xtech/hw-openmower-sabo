@@ -40,7 +40,7 @@ while getopts ":r:lkzh" opt; do
         k) KEEP_CFG=1 ;;
         z) WITH_NO_FILLS=1 ;;
         h) usage 0 ;;
-        *) echo "Unbekannte Option: -$OPTARG" >&2; usage 1 ;;
+        *) echo "Unknown option: -$OPTARG" >&2; usage 1 ;;
     esac
 done
 
