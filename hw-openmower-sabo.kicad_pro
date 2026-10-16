@@ -453,6 +453,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -464,6 +465,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -475,6 +477,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -813,6 +816,7 @@
       "pin_to_pin": "ignore",
       "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -885,7 +889,6 @@
       {
         "clearance": 0.15,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.2,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -895,7 +898,7 @@
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
-        "tuning_profile": "",
+        "tuning_profile": "USB_90R",
         "via_diameter": 0.45,
         "via_drill": 0.2
       }
@@ -903,8 +906,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "PWR",
@@ -936,11 +939,15 @@
       },
       {
         "netclass": "USB",
-        "pattern": "/USB_EXT.N"
+        "pattern": "/USB_EXT.*"
       },
       {
         "netclass": "USB",
-        "pattern": "/USB_EXT.P"
+        "pattern": "/Connectors/USBH1.*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/Connectors/USBH2.*"
       }
     ]
   },
@@ -1643,7 +1650,7 @@
         "uuid": "e12e8a63-1d1b-4736-9aba-a87a258b2b11"
       }
     ],
-    "used_designators": "S2\\-J3,Q3,Q5,Q7,Q9-12,U2,U12,U14-17,JP6,R2,R4,R87-88,R91-114,C2,C6-8,C52,C54,C60,C94,C97-98,C100-106,D3,D7,D11,D17,#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144-145,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-183,J2-3,J10",
+    "used_designators": "#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144-145,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-183,C2,C6-8,C52,C54,C60,C94,C97-98,C100-106,D3,D7,D11,D17,J2-3,J10,JP6,Q3,Q5,Q7,Q9-12,R2,R4,R87-88,R91-114,S2\\-J3,U2,U12,U14-17",
     "variants": [
       {
         "name": "Series-I"
@@ -1718,6 +1725,33 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5990600,
+            "diff_pair_gap": 200000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 200000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 6050700,
+            "diff_pair_gap": 200000,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 200000
+          }
+        ],
+        "profile_name": "USB_90R",
+        "target_impedance": 90.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }
