@@ -120,7 +120,7 @@
           ""
         ],
         [
-          "courtyards_overlap|266048527|68968535|50b5ae5c-5fd6-4fcd-b14d-1fae712eeb6e|efb10177-97ad-4282-973d-e3c95c5659b5",
+          "courtyards_overlap|266217226|68955477|50b5ae5c-5fd6-4fcd-b14d-1fae712eeb6e|efb10177-97ad-4282-973d-e3c95c5659b5",
           ""
         ],
         [
@@ -544,7 +544,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v0.6.1"
+      "sch_revision": "v0.7.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -911,7 +911,7 @@
       },
       {
         "netclass": "PWR",
-        "pattern": "+5V"
+        "pattern": "/5V"
       },
       {
         "netclass": "PWR",
@@ -1512,12 +1512,6 @@
         },
         {
           "group_by": false,
-          "label": "JLC",
-          "name": "JLC",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "CONFIGURATION",
           "name": "CONFIGURATION",
           "show": false
@@ -1572,12 +1566,42 @@
         },
         {
           "group_by": false,
-          "label": "LCSC Part",
-          "name": "LCSC Part",
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Resistance",
+          "name": "Resistance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Type",
+          "name": "Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Purchase-URL",
+          "name": "Purchase-URL",
           "show": false
         }
       ],
-      "filter_string": "R",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
@@ -1646,7 +1670,7 @@
         "uuid": "e12e8a63-1d1b-4736-9aba-a87a258b2b11"
       }
     ],
-    "used_designators": "#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144-145,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-183,C2,C6-8,C52,C54,C60,C94,C97-98,C100-106,D3,D7,D11,D17,J2-3,J10,JP6,Q3,Q5,Q7,Q9-12,R2,R4,R87-88,R91-114,S2\\-J3,U2,U12,U14-17",
+    "used_designators": "#PWR9,#PWR11,#PWR17,#PWR36,#PWR90,#PWR92,#PWR106-107,#PWR115,#PWR132,#PWR142,#PWR144-145,#PWR147,#PWR161-162,#PWR166,#PWR170,#PWR172,#PWR174-185,C2,C6-8,C52,C54,C60,C94,C97-106,D3,D7,D11,D17,J2-3,J10,JP6,Q3,Q5,Q7,Q9-12,R2,R4,R87-88,R91-114,S2\\-J3,U2,U12,U14-17,U28",
     "variants": [
       {
         "name": "Series-I"
@@ -1715,7 +1739,8 @@
     ]
   ],
   "text_variables": {
-    "git_version": "v0.0.0"
+    "git_version": "v0.0.0",
+    "nlbn": ".."
   },
   "tuning_profiles": {
     "meta": {

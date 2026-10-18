@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "OpenMower SABO Carrierboard for Series I & II")
-		(date "2026-09-30")
-		(rev "v0.6.1")
+		(date "2026-10-18")
+		(rev "v0.7.0")
 		(company "Apeheanger <joerg@ebeling.ws> for OpenMower")
 		(comment 1 "This design is licensed under CC BY-NC 4.0")
 	)
@@ -6752,17 +6752,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3277811"
-			(at 219.71 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "f2e13331-c8ae-46fc-aec2-ba29a205c246")
 		)
@@ -9506,17 +9495,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3277811"
-			(at 187.96 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "c24268cf-1685-43e1-a453-f2938947685e")
 		)
@@ -9813,17 +9791,6 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 66.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C22859"
 			(at 66.04 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10385,6 +10352,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 66.04 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22859"
 			(at 66.04 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -12640,17 +12618,6 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3277811"
-			(at 219.71 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "89d288d1-edda-4a1f-9a2d-7522aeb65199")
 		)
@@ -13651,17 +13618,6 @@
 				)
 			)
 		)
-		(property "JLC" "C22859"
-			(at 86.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "APPLICATION" ""
 			(at 86.36 68.58 0)
 			(hide yes)
@@ -14213,6 +14169,17 @@
 			)
 		)
 		(property "Voltage Rated" ""
+			(at 86.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C22859"
 			(at 86.36 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -17370,17 +17337,6 @@
 		)
 		(property "Voltage Rated" ""
 			(at 187.96 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C3277811"
-			(at 187.96 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "OpenMower SABO Carrierboard for Series I & II")
-		(date "2026-09-30")
-		(rev "v0.6.1")
+		(date "2026-10-18")
+		(rev "v0.7.0")
 		(company "Apeheanger <joerg@ebeling.ws> for OpenMower")
 		(comment 1 "This design is licensed under CC BY-NC 4.0")
 	)
@@ -4582,7 +4582,7 @@
 				)
 			)
 		)
-		(property "JLC" "C4154618"
+		(property "LCSC Part #" "C4154618"
 			(at 111.76 104.14 0)
 			(hide yes)
 			(show_name no)
