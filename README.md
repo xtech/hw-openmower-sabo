@@ -70,7 +70,19 @@ The **old** instructions are still here: [INSTALL-HARDWARE-AND-SOFTWARE-PREP.md]
 
 ### Meaning of the Buttons
 
-The meaning of the buttons is context driven
+The meaning of the buttons is screen or context driven
+
+#### Meaning of the navigation keys (LCD)
+
+The navigation keys right of the LCD exist on both series and are context driven as well.
+
+| Button     | Main screen                            | Menu                  | Settings                  |
+| ---------- | -------------------------------------- | --------------------- | ------------------------- |
+| Up / Down  | Volume − / + (5 % steps, hold repeats) | Previous / next item  | Previous / next setting   |
+| Left/Right | –                                      | –                     | Decrease / increase value |
+| OK         | –                                      | Open the entry        | –                         |
+| Menu       | Open / close the menu                  | Open / close the menu | Open / close the menu     |
+| Back       | Close the menu                         | Close the menu        | Save & close              |
 
 #### Meaning of the Buttons in IDLE context
 
