@@ -84,6 +84,22 @@
       ],
       "drc_exclusions": [
         [
+          "clearance|109075000|61300000|283acdb3-8c29-426e-8fff-51f30e9e97fe|89325983-872a-40fb-a6e7-1b303ab9ea77",
+          ""
+        ],
+        [
+          "clearance|109075000|62200000|3a76a0f5-aeb2-4bf0-af49-4f32d753906d|938c9a42-7c9b-4b99-a719-e66c2b6f0310",
+          ""
+        ],
+        [
+          "clearance|113300000|60900000|6572af68-fe89-4a95-86a5-84c2783207e9|74dbfd44-0abf-4ba8-beed-f18f3283efaa",
+          ""
+        ],
+        [
+          "clearance|113300000|62600000|6c7795ba-59ab-4dac-8b1a-925b3ea93e55|9bc3f189-4d8c-4357-861b-6756dc9b9601",
+          ""
+        ],
+        [
           "courtyards_overlap|107225000|87973020|8e1500d9-96ef-4a02-b341-fb6cf45a35ef|c580dbcc-227b-473d-b289-0a7556b11e39",
           ""
         ],

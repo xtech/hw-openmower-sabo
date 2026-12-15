@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20251024)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(symbol "Ardusimple_F9P"
 		(pin_names
 			(offset 1.016)
@@ -9,8 +9,12 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "XA1"
 			(at 0 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -19,6 +23,8 @@
 		)
 		(property "Value" "Ardusimple_F9P"
 			(at 0 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -27,56 +33,68 @@
 		)
 		(property "Footprint" "xtech:Arduino_Uno_Shield_Ardusimple_Budget"
 			(at 45.72 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 45.72 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.524 1.524)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Config" "do not place"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "DNP" "Y"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "ki_fp_filters" "Arduino_Uno_Shield"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "Ardusimple_F9P_0_0"
@@ -91,9 +109,10 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start -1.27 5.08)
-				(end 5.08 5.08)
+			(polyline
+				(pts
+					(xy -1.27 24.13) (xy 0 24.13) (xy 0 21.59) (xy -1.27 21.59)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -113,33 +132,20 @@
 					(type none)
 				)
 			)
+			(rectangle
+				(start -1.27 5.08)
+				(end 5.08 5.08)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 0 22.86) (xy 1.27 22.86)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 5.08) (xy 5.08 7.62)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 16.51) (xy 5.08 15.24)
 				)
 				(stroke
 					(width 0)
@@ -163,7 +169,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 24.13) (xy 0 24.13) (xy 0 21.59) (xy -1.27 21.59)
+					(xy 5.08 16.51) (xy 5.08 15.24)
 				)
 				(stroke
 					(width 0)
@@ -173,12 +179,16 @@
 					(type none)
 				)
 			)
-			(text "Power"
-				(at 5.08 11.43 900)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
+			(polyline
+				(pts
+					(xy 5.08 5.08) (xy 5.08 7.62)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(text "Serial"
@@ -189,11 +199,20 @@
 					)
 				)
 			)
+			(text "Power"
+				(at 5.08 11.43 900)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
 		)
 		(symbol "Ardusimple_F9P_1_1"
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "3.3V"
 					(effects
 						(font
@@ -229,7 +248,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A0"
 					(effects
 						(font
@@ -247,7 +267,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A1"
 					(effects
 						(font
@@ -265,7 +286,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A2"
 					(effects
 						(font
@@ -283,7 +305,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A3"
 					(effects
 						(font
@@ -301,7 +324,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A4"
 					(effects
 						(font
@@ -319,7 +343,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "A5"
 					(effects
 						(font
@@ -337,7 +362,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "AREF"
 					(effects
 						(font
@@ -391,79 +417,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
-				(name "D10_CS"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 16.51 3.81 180)
-				(length 7.62) hide
-				(name "D11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 16.51 3.81 180)
-				(length 7.62) hide
-				(name "D12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 16.51 3.81 180)
-				(length 7.62) hide
-				(name "D13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D2_INT0"
 					(effects
 						(font
@@ -481,7 +436,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D3_INT1"
 					(effects
 						(font
@@ -499,7 +455,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D4"
 					(effects
 						(font
@@ -517,7 +474,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D5"
 					(effects
 						(font
@@ -535,7 +493,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D6"
 					(effects
 						(font
@@ -553,7 +512,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D7"
 					(effects
 						(font
@@ -571,7 +531,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D8"
 					(effects
 						(font
@@ -589,7 +550,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "D9"
 					(effects
 						(font
@@ -598,6 +560,82 @@
 					)
 				)
 				(number "D9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 16.51 3.81 180)
+				(length 7.62)
+				(hide yes)
+				(name "D10_CS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 16.51 3.81 180)
+				(length 7.62)
+				(hide yes)
+				(name "D11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 16.51 3.81 180)
+				(length 7.62)
+				(hide yes)
+				(name "D12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 16.51 3.81 180)
+				(length 7.62)
+				(hide yes)
+				(name "D13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -679,7 +717,8 @@
 			)
 			(pin no_connect input_low
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "RESET"
 					(effects
 						(font
@@ -697,7 +736,8 @@
 			)
 			(pin no_connect clock
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "SCL"
 					(effects
 						(font
@@ -715,7 +755,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "SDA"
 					(effects
 						(font
@@ -733,7 +774,8 @@
 			)
 			(pin no_connect line
 				(at 16.51 3.81 180)
-				(length 7.62) hide
+				(length 7.62)
+				(hide yes)
 				(name "VIN"
 					(effects
 						(font
@@ -750,13 +792,18 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "Dummy"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -765,6 +812,8 @@
 		)
 		(property "Value" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -773,29 +822,35 @@
 		)
 		(property "Footprint" "xtech:Dummy"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "Dummy_0_1"
@@ -821,227 +876,18 @@
 				)
 			)
 		)
-	)
-	(symbol "PCA9512ADP"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "U"
-			(at 0 11.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PCA9512ADP"
-			(at 0 8.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-8_3x3mm_P0.65mm"
-			(at 0 -11.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9512A.pdf"
-			(at 0 -13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Hot-swappable I2C bus buffer with level shifting, 2.7-5.5 V, 400 kHz, TSSOP-8"
-			(at 0 -16.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part #" "C2652393"
-			(at 0 -19.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "PCA9512ADP_1_1"
-			(rectangle
-				(start -8.89 6.35)
-				(end 8.89 -6.35)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(pin power_in line
-				(at 11.43 3.81 180)
-				(length 2.54)
-				(name "VCC2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 11.43 -1.27 180)
-				(length 2.54)
-				(name "SCLOUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at -11.43 -1.27 0)
-				(length 2.54)
-				(name "SCLIN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 11.43 -3.81 180)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -11.43 -3.81 0)
-				(length 2.54)
-				(name "ACC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at -11.43 1.27 0)
-				(length 2.54)
-				(name "SDAIN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 11.43 1.27 180)
-				(length 2.54)
-				(name "SDAOUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -11.43 3.81 0)
-				(length 2.54)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
+		(embedded_fonts no)
 	)
 	(symbol "UM9xx_WitMotion"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 7.62 1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1050,6 +896,8 @@
 		)
 		(property "Value" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1058,29 +906,35 @@
 		)
 		(property "Footprint" "xtech:UM9XX_WitMotion"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "UM9xx_WitMotion_0_1"
@@ -1108,60 +962,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 17.78 10.16 180)
-				(length 2.54)
-				(name "TXD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 17.78 7.62 180)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 17.78 5.08 180)
-				(length 2.54)
-				(name "EN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1313,14 +1113,73 @@
 					)
 				)
 			)
+			(pin output line
+				(at 17.78 10.16 180)
+				(length 2.54)
+				(name "TXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 17.78 7.62 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 5.08 180)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "xESC2"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at -2.54 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1329,6 +1188,8 @@
 		)
 		(property "Value" "xESC2"
 			(at -2.54 -25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1337,50 +1198,40 @@
 		)
 		(property "Footprint" "xtech:xESC2-mini"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "xESC2_0_0"
 			(text "Comms"
 				(at -17.78 10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Motor Sensors"
-				(at 8.89 31.75 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "Phases"
-				(at 12.7 46.99 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1397,6 +1248,22 @@
 			)
 			(text "Programming"
 				(at -13.97 29.21 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Motor Sensors"
+				(at 8.89 31.75 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "Phases"
+				(at 12.7 46.99 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1429,96 +1296,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -24.13 15.24 0)
-				(length 2.54)
-				(name "RESET"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -24.13 7.62 0)
-				(length 2.54)
-				(name "MISO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -24.13 3.81 0)
-				(length 2.54)
-				(name "MOSI/TX"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -24.13 0 0)
-				(length 2.54)
-				(name "SCK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -24.13 -3.81 0)
-				(length 2.54)
-				(name "NCS/RX"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1689,6 +1466,96 @@
 				)
 			)
 			(pin input line
+				(at -24.13 15.24 0)
+				(length 2.54)
+				(name "RESET"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -24.13 7.62 0)
+				(length 2.54)
+				(name "MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -24.13 3.81 0)
+				(length 2.54)
+				(name "MOSI/TX"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -24.13 0 0)
+				(length 2.54)
+				(name "SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -24.13 -3.81 0)
+				(length 2.54)
+				(name "NCS/RX"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
 				(at -24.13 35.56 0)
 				(length 2.54)
 				(name "GND"
@@ -1779,5 +1646,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )
